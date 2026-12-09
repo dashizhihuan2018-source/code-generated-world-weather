@@ -1,0 +1,33 @@
+name: Sync verified public models
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Full commit SHA of the verified public catalog
+        type: string
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: model-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish category assets and index
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE: ${{ inputs.source }}
+        run: |
+          set -euo pipefail
+          category="${GITHUB_REPOSITORY##*/code-generated-world-}"
+          size=$(gh api "repos/$GITHUB_REPOSITORY" --jq .size)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 category_storage.py "$category" "$SOURCE" --existing-bytes "$((size * 1024))"
