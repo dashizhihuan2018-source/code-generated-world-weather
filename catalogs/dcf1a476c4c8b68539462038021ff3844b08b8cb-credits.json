@@ -1,0 +1,1412 @@
+[
+  {
+    "number": "TQ0001",
+    "id": "weather-proc-hz-river-fog",
+    "name": "钱塘江贴水平流雾",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/weather",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0002",
+    "id": "weather-proc-hz-valley-cloud",
+    "name": "千岛湖山坳雨后低云",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/weather",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0003",
+    "id": "weather-proc-hz-shower-cell",
+    "name": "钱塘平原午后雷雨单体",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/956427f337181be261b0a1be7bbb2e5f6c0acf6d/source-weather-4defedf1eb1ee4751a28.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0004",
+    "id": "weather-proc-hz-plum-paving",
+    "name": "梅雨积水里的交叠涟漪",
+    "author": "代码生成世界 contributors / Amal Kumar",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/grey_stone_path",
+    "sources": [
+      {
+        "author": "Amal Kumar",
+        "url": "https://polyhaven.com/a/grey_stone_path",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0005",
+    "id": "weather-proc-hz-tile-drip",
+    "name": "江南瓦檐雨歇悬滴",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/956427f337181be261b0a1be7bbb2e5f6c0acf6d/source-weather-4defedf1eb1ee4751a28.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0006",
+    "id": "weather-proc-hz-lotus-dew",
+    "name": "西溪荷盘晨露",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/ef39f99198f052e50daad8479ac607802886d129/source-weather-68e34d976cb4993ee6d1.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0007",
+    "id": "weather-proc-hz-tea-frost",
+    "name": "龙井茶芽辐射霜",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/956427f337181be261b0a1be7bbb2e5f6c0acf6d/source-weather-4defedf1eb1ee4751a28.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0008",
+    "id": "weather-proc-hz-bamboo-snow",
+    "name": "龙坞茶园竹栏湿雪",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/weather",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0009",
+    "id": "weather-proc-hz-gutter-hail",
+    "name": "拱墅阵雹后的沟口",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/weather",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0010",
+    "id": "weather-proc-hz-wire-glaze",
+    "name": "临安山谷导线雨凇",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/956427f337181be261b0a1be7bbb2e5f6c0acf6d/source-weather-4defedf1eb1ee4751a28.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0011",
+    "id": "weather-hq-cumulus-01",
+    "name": "左峰渐低积云",
+    "author": "JangaFX",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_01_variant_0000.vdb",
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0012",
+    "id": "weather-hq-cumulus-02",
+    "name": "连峰宽底积云",
+    "author": "JangaFX",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_02_variant_0000.vdb",
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0013",
+    "id": "weather-hq-cumulus-03",
+    "name": "离散云絮与厚云塔",
+    "author": "JangaFX",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_03_variant_0000.vdb",
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0014",
+    "id": "weather-hq-cumulus-04",
+    "name": "双翼缓丘积云",
+    "author": "JangaFX",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_04_variant_0000.vdb",
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0015",
+    "id": "weather-hq-cumulus-05",
+    "name": "暗腹翻涌积云",
+    "author": "JangaFX",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_05_variant_0000.vdb",
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0016",
+    "id": "weather-hq-cumulus-06",
+    "name": "横展多塔积云",
+    "author": "JangaFX",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_06_variant_0000.vdb",
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0017",
+    "id": "weather-hq-cumulus-07",
+    "name": "叠顶蜂巢积云",
+    "author": "JangaFX",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_07_variant_0000.vdb",
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0018",
+    "id": "weather-hq-cumulus-08",
+    "name": "双核相连积云",
+    "author": "JangaFX",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_08_variant_0000.vdb",
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0019",
+    "id": "weather-hq-cumulus-09",
+    "name": "中央孤峰积云",
+    "author": "JangaFX",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_09_variant_0000.vdb",
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0020",
+    "id": "weather-hq-cumulus-10",
+    "name": "鞍口双峰积云",
+    "author": "JangaFX",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_10_variant_0000.vdb",
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0021",
+    "id": "weather-hq-lenticular-stack",
+    "name": "山波叠荚云",
+    "author": "代码生成世界 contributors（云形）；JangaFX（三维密度细节）",
+    "license": "MIT；原始体积 CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_01_variant_0000.vdb",
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0022",
+    "id": "weather-hq-cirrus-filaments",
+    "name": "高空纤丝卷云",
+    "author": "代码生成世界 contributors（云形）；JangaFX（三维密度细节）",
+    "license": "MIT；原始体积 CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_01_variant_0000.vdb",
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0023",
+    "id": "weather-hq-condensation-funnel",
+    "name": "弯曲凝结漏斗",
+    "author": "代码生成世界 contributors（云形）；JangaFX（三维密度细节）",
+    "license": "MIT；原始体积 CC0-1.0",
+    "licenseUrl": "https://jangafx.com/software/embergen/download/free-vdb-animations#asset-4",
+    "url": "https://huggingface.co/datasets/Tengpaz/worldrenderer-dataset-test/blob/debd1dd7ddce05b9732bbc52662a888d65ddbdc5/0031/CloudPackVDB/cloud_01_variant_0000.vdb",
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0024",
+    "id": "weather-hq-harvey-rainband",
+    "name": "哈维暴雨带 · 休斯敦",
+    "author": "NOAA / NWS NEXRAD（观测）；代码生成世界 contributors（体积重建）",
+    "license": "MIT；原始观测数据按 NOAA NODD 开放条款使用",
+    "licenseUrl": "https://registry.opendata.aws/noaa-nexrad/",
+    "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2017/08/27/KHGX/KHGX20170827_080311_V06",
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0025",
+    "id": "weather-hq-erie-snowband",
+    "name": "伊利湖效应雪带 · 布法罗",
+    "author": "NOAA / NWS NEXRAD（观测）；代码生成世界 contributors（体积重建）",
+    "license": "MIT；原始观测数据按 NOAA NODD 开放条款使用",
+    "licenseUrl": "https://registry.opendata.aws/noaa-nexrad/",
+    "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2022/11/18/KBUF/KBUF20221118_120415_V06",
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0026",
+    "id": "weather-hq-freefall-raindrops",
+    "name": "自由落雨 · 微距水滴群",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://gpm.nasa.gov/science/anatomy-of-a-raindrop",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0027",
+    "id": "weather-hq-dendrite-flurry",
+    "name": "飘雪 · 微距枝晶群",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://www.snowcrystals.com/guide/guide.html",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0028",
+    "id": "weather-proc-pendant-cloud",
+    "name": "乳状悬垂云底",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/299ca7653a449ae936ef6d152d34b8d4166f9e22/source-weather-e870144b126c7da2a67c.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0029",
+    "id": "weather-proc-fallstreak-hole",
+    "name": "穿洞云与降水幡",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/299ca7653a449ae936ef6d152d34b8d4166f9e22/source-weather-e870144b126c7da2a67c.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0030",
+    "id": "weather-proc-impact-coronet",
+    "name": "雨滴撞水冠",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/7a5268d2f750dd238adf6f91aa221b60d0e2df7e/source-weather-e74a7bd7c6537d9b2c77.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0031",
+    "id": "weather-proc-glaze-fringe",
+    "name": "冰沿与垂挂冰锥",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/7a5268d2f750dd238adf6f91aa221b60d0e2df7e/source-weather-e74a7bd7c6537d9b2c77.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0032",
+    "id": "weather-v4-hz-hollow-column",
+    "name": "空心双端柱晶",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/ef39f99198f052e50daad8479ac607802886d129/source-weather-68e34d976cb4993ee6d1.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0033",
+    "id": "weather-v4-hz-capped-column",
+    "name": "双帽柱状雪晶",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/ef39f99198f052e50daad8479ac607802886d129/source-weather-68e34d976cb4993ee6d1.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0034",
+    "id": "weather-v4-hz-bullet-rosette",
+    "name": "子弹柱玫瑰晶",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/ef39f99198f052e50daad8479ac607802886d129/source-weather-68e34d976cb4993ee6d1.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0035",
+    "id": "weather-v4-hz-triangular-plate",
+    "name": "三长三短板晶",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/ef39f99198f052e50daad8479ac607802886d129/source-weather-68e34d976cb4993ee6d1.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0036",
+    "id": "weather-v4-hz-castellanus",
+    "name": "堡状高积云",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/ef39f99198f052e50daad8479ac607802886d129/source-weather-68e34d976cb4993ee6d1.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0037",
+    "id": "weather-v4-hz-reed-plume",
+    "name": "湿芦穗挂珠",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/ef39f99198f052e50daad8479ac607802886d129/source-weather-68e34d976cb4993ee6d1.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0038",
+    "id": "weather-survey-hz-meiyu-20240623",
+    "name": "杭州梅雨锋 · 梅雨带雨水场",
+    "author": "NOAA/NCEP GFS",
+    "license": "NOAA open data (U.S. Government work)",
+    "licenseUrl": "https://registry.opendata.aws/noaa-gfs-bdp-pds/",
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20240623/00/atmos/gfs.t00z.pgrb2.0p25.f000",
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0039",
+    "id": "weather-survey-gpm-fuzhou-core",
+    "name": "抚州邻域 · 对流高反射率核心",
+    "author": "Jiayan Yang / GPM DPR",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://zenodo.org/records/11215414",
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0040",
+    "id": "weather-survey-gpm-jiangxi-stratiform",
+    "name": "赣东邻域 · 层状降水回波",
+    "author": "Jiayan Yang / GPM DPR",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://zenodo.org/records/11215414",
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0041",
+    "id": "weather-v4-hz-rafter-frost",
+    "name": "背阴木梁白霜",
+    "author": "代码生成世界 contributors / Rob Tuytel",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/rough_wood",
+    "sources": [
+      {
+        "author": "Rob Tuytel",
+        "url": "https://polyhaven.com/a/rough_wood",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0042",
+    "id": "weather-v4-hz-slush-track",
+    "name": "脚印里融雪成浆",
+    "author": "代码生成世界 contributors / Rob Tuytel",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/snow_03",
+    "sources": [
+      {
+        "author": "Rob Tuytel",
+        "url": "https://polyhaven.com/a/snow_03",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0043",
+    "id": "weather-v4-hz-sunshine-card",
+    "name": "日照计弧形记录卡焦痕",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/417c55d922fa5063343f90b1c4a5e2836ba9c660/source-weather-f7f30c882382e91482f7.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0044",
+    "id": "weather-v4-hz-evaporation-hook",
+    "name": "蒸发皿静水井的钩针",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/417c55d922fa5063343f90b1c4a5e2836ba9c660/source-weather-0e8a23536d347cfafbe7.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0045",
+    "id": "weather-v4-hz-psychrometer",
+    "name": "湿球纱套的蒸发温差",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/417c55d922fa5063343f90b1c4a5e2836ba9c660/source-weather-641658f1eaef67ce3698.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0046",
+    "id": "weather-v4-hz-cold-pipe",
+    "name": "冷铜管壁的外凝结露",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/417c55d922fa5063343f90b1c4a5e2836ba9c660/source-weather-ea4f6a51ee3acadffeea.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0047",
+    "id": "weather-scan-vosges-ventifact",
+    "name": "孚日山多面风棱石",
+    "author": "Ecole Nationale Supérieure de Géologie / Yann Hautevelle",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/galet-eolise-ventifact-7f86615ce94e4ac09d31f191e746534a",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://sketchfab.com/3d-models/galet-eolise-ventifact-7f86615ce94e4ac09d31f191e746534a"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-025/7f86615ce94e4ac09d31f191e746534a.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0048",
+    "id": "weather-scan-magdeburg-rock-snow",
+    "name": "马格德堡公园岩群残雪",
+    "author": "insomnia333",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/3d-scan-snow-rocks-b884fcae69bc44af9114e827ce680dbc",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://sketchfab.com/3d-models/3d-scan-snow-rocks-b884fcae69bc44af9114e827ce680dbc"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-028/b884fcae69bc44af9114e827ce680dbc.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0049",
+    "id": "weather-scan-thin-ventifact",
+    "name": "薄刃状风蚀砾石",
+    "author": "Ecole Nationale Supérieure de Géologie / Yann Hautevelle",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/galet-eolise-09f7eca91e3e4752b81c10f716fc3610",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://sketchfab.com/3d-models/galet-eolise-09f7eca91e3e4752b81c10f716fc3610"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-009/09f7eca91e3e4752b81c10f716fc3610.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0050",
+    "id": "weather-scan-hail-section-03",
+    "name": "墨尔本同心层冰雹切片",
+    "author": "Joshua Soderholm, Matthew Kumjian",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.5281/zenodo.6831306",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://doi.org/10.5281/zenodo.6831306"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://zenodo.org/api/records/6831306/files/photos.zip/content"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0051",
+    "id": "weather-scan-hail-section-10",
+    "name": "墨尔本分叶状冰雹切片",
+    "author": "Joshua Soderholm, Matthew Kumjian",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.5281/zenodo.6831306",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://doi.org/10.5281/zenodo.6831306"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://zenodo.org/api/records/6831306/files/photos.zip/content"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0052",
+    "id": "weather-v4-hz-crest-gage",
+    "name": "洪峰记录管内的软木印",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/915a461b601520abd629b23cc595786fb137903f/source-weather-45dde157a5f87a660fa6.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0053",
+    "id": "weather-v4-hz-frost-wedge",
+    "name": "页岩节理中的冻结水楔",
+    "author": "代码生成世界 contributors / Dario Barresi / Rico Cilliers",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/rock_face_03",
+    "sources": [
+      {
+        "slug": "rock_face_03",
+        "author": "Dario Barresi / Rico Cilliers",
+        "roles": {
+          "Dario Barresi": "Photography",
+          "Rico Cilliers": "Processing"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/rock_face_03",
+        "files": {
+          "rock_face_03-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_diff_2k.jpg",
+            "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece"
+          },
+          "rock_face_03-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_nor_gl_2k.jpg",
+            "sha256": "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec"
+          },
+          "rock_face_03-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_disp_2k.jpg",
+            "sha256": "5d24ec5a7f4f7333bcf9c158f63d0059d9a3ba234eeff7570a5f6cf2f4522cd5"
+          },
+          "rock_face_03-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_rough_2k.jpg",
+            "sha256": "9ca3e9e196685f702328f24d66f039b72f5330fc35cf2a2c265cfa50a7916301"
+          }
+        }
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0054",
+    "id": "weather-v4-hz-scarp",
+    "name": "梅汛淘刷后的悬根土坎",
+    "author": "代码生成世界 contributors / Amal Kumar",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/excavated_soil_wall",
+    "sources": [
+      {
+        "slug": "excavated_soil_wall",
+        "author": "Amal Kumar",
+        "roles": {
+          "Amal Kumar": "All"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/excavated_soil_wall",
+        "files": {
+          "excavated_soil_wall-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_diff_2k.jpg",
+            "sha256": "228effbe6848a4c95ac18030ea9a5de59a2fdd98f1ffb00ff16ac8e49920df9b"
+          },
+          "excavated_soil_wall-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_nor_gl_2k.jpg",
+            "sha256": "95aec73af2943290156d352044e8d1daff40b99512948232ab46096e6d37b56d"
+          },
+          "excavated_soil_wall-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_disp_2k.jpg",
+            "sha256": "3884dd2b499c976fa425c6642864b5b7a621bf854e67cdcf375f6e9b66568b9a"
+          },
+          "excavated_soil_wall-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_rough_2k.jpg",
+            "sha256": "da6ce26f820e43ff41aee784868b66e4ef5febcb96437f28abbd2048fc7cfe70"
+          }
+        }
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0055",
+    "id": "weather-v4-hz-overflow-bell",
+    "name": "雨水花园的溢流钟口",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/915a461b601520abd629b23cc595786fb137903f/source-weather-88ef58f19c3b549c9f39.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0056",
+    "id": "weather-v4-hz-pappus",
+    "name": "受湿收束的冠毛种序",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/915a461b601520abd629b23cc595786fb137903f/source-weather-1a01151a5fb512a2ecef.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0057",
+    "id": "weather-v4-hz-ice-lens",
+    "name": "浅层冻土的分凝冰透镜",
+    "author": "代码生成世界 contributors / Amal Kumar / Lennart Demes / ambientCG",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/excavated_soil_wall",
+    "sources": [
+      {
+        "slug": "excavated_soil_wall",
+        "author": "Amal Kumar",
+        "roles": {
+          "Amal Kumar": "All"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/excavated_soil_wall",
+        "files": {
+          "excavated_soil_wall-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_diff_2k.jpg",
+            "sha256": "228effbe6848a4c95ac18030ea9a5de59a2fdd98f1ffb00ff16ac8e49920df9b"
+          },
+          "excavated_soil_wall-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_nor_gl_2k.jpg",
+            "sha256": "95aec73af2943290156d352044e8d1daff40b99512948232ab46096e6d37b56d"
+          },
+          "excavated_soil_wall-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_disp_2k.jpg",
+            "sha256": "3884dd2b499c976fa425c6642864b5b7a621bf854e67cdcf375f6e9b66568b9a"
+          },
+          "excavated_soil_wall-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/excavated_soil_wall/excavated_soil_wall_rough_2k.jpg",
+            "sha256": "da6ce26f820e43ff41aee784868b66e4ef5febcb96437f28abbd2048fc7cfe70"
+          }
+        }
+      },
+      {
+        "slug": "Ice001",
+        "author": "Lennart Demes / ambientCG",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://docs.ambientcg.com/license/",
+        "url": "https://ambientcg.com/a/Ice001",
+        "download": "https://ambientcg.com/get?file=Ice001_2K-JPG.zip",
+        "archiveSHA256": "8b947252e01f8d454ed078b065f7bc17e43459bc2de89e587ccff96f13a77bfe",
+        "method": "Procedural PBR",
+        "files": {
+          "Ice001-diffuse.jpg": {
+            "member": "Ice001_2K-JPG_Color.jpg",
+            "sha256": "397e2fcf9b79c53a5c131a0d7029e52dd955dafe18084b2fbf933f973b0b6124"
+          },
+          "Ice001-nor_gl.jpg": {
+            "member": "Ice001_2K-JPG_NormalGL.jpg",
+            "sha256": "2014646e3132ab14678539905d9790d3dbb8e31708830155caf8f7a69a8d3b10"
+          },
+          "Ice001-rough.jpg": {
+            "member": "Ice001_2K-JPG_Roughness.jpg",
+            "sha256": "c747048e5f5803086becaf9ebc4e99c39f9c209c450a2b364c38daaecf19822a"
+          },
+          "Ice001-displacement.jpg": {
+            "member": "Ice001_2K-JPG_Displacement.jpg",
+            "sha256": "b282c0845d98e9da724d20425a7a1cea7f93032cab89cea1c557cc97c8f83ce7"
+          }
+        }
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0058",
+    "id": "weather-v4-hz-frost-jacking",
+    "name": "冻胀抬起的嵌砖边口",
+    "author": "代码生成世界 contributors / Dario Barresi / Rico Cilliers / Rob Tuytel / Lennart Demes / ambientCG",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/rock_face_03",
+    "sources": [
+      {
+        "slug": "rock_face_03",
+        "author": "Dario Barresi / Rico Cilliers",
+        "roles": {
+          "Dario Barresi": "Photography",
+          "Rico Cilliers": "Processing"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/rock_face_03",
+        "files": {
+          "rock_face_03-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_diff_2k.jpg",
+            "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece"
+          },
+          "rock_face_03-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_nor_gl_2k.jpg",
+            "sha256": "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec"
+          },
+          "rock_face_03-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_disp_2k.jpg",
+            "sha256": "5d24ec5a7f4f7333bcf9c158f63d0059d9a3ba234eeff7570a5f6cf2f4522cd5"
+          },
+          "rock_face_03-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_rough_2k.jpg",
+            "sha256": "9ca3e9e196685f702328f24d66f039b72f5330fc35cf2a2c265cfa50a7916301"
+          }
+        }
+      },
+      {
+        "slug": "brown_mud",
+        "author": "Rob Tuytel",
+        "roles": {
+          "Rob Tuytel": "All"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/brown_mud",
+        "files": {
+          "brown_mud-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_diff_2k.jpg",
+            "sha256": "726a0f5222fdf8b2bcdbec56fee8ea55150c217eab35a893ad5831f28cee3a5f"
+          },
+          "brown_mud-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_nor_gl_2k.jpg",
+            "sha256": "a3df5f6f7493a1762626c6d0d47872d969744a49931de50fe79f71a5eae8f857"
+          },
+          "brown_mud-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_disp_2k.jpg",
+            "sha256": "cd42cf5e42a77ce272c4d5a1ec32fc67008854664c072f1206a6a4946d0e754d"
+          },
+          "brown_mud-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_rough_2k.jpg",
+            "sha256": "7f37ed5a6d6d6206ea263df37393715883b491a2dff1c8cfa67239922db29ee4"
+          }
+        }
+      },
+      {
+        "slug": "Ice001",
+        "author": "Lennart Demes / ambientCG",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://docs.ambientcg.com/license/",
+        "url": "https://ambientcg.com/a/Ice001",
+        "download": "https://ambientcg.com/get?file=Ice001_2K-JPG.zip",
+        "archiveSHA256": "8b947252e01f8d454ed078b065f7bc17e43459bc2de89e587ccff96f13a77bfe",
+        "method": "Procedural PBR",
+        "files": {
+          "Ice001-diffuse.jpg": {
+            "member": "Ice001_2K-JPG_Color.jpg",
+            "sha256": "397e2fcf9b79c53a5c131a0d7029e52dd955dafe18084b2fbf933f973b0b6124"
+          },
+          "Ice001-nor_gl.jpg": {
+            "member": "Ice001_2K-JPG_NormalGL.jpg",
+            "sha256": "2014646e3132ab14678539905d9790d3dbb8e31708830155caf8f7a69a8d3b10"
+          },
+          "Ice001-rough.jpg": {
+            "member": "Ice001_2K-JPG_Roughness.jpg",
+            "sha256": "c747048e5f5803086becaf9ebc4e99c39f9c209c450a2b364c38daaecf19822a"
+          },
+          "Ice001-displacement.jpg": {
+            "member": "Ice001_2K-JPG_Displacement.jpg",
+            "sha256": "b282c0845d98e9da724d20425a7a1cea7f93032cab89cea1c557cc97c8f83ce7"
+          }
+        }
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0059",
+    "id": "weather-v4-hz-snow-crust",
+    "name": "软雪上的破碎融冻硬壳",
+    "author": "代码生成世界 contributors / Lennart Demes / ambientCG",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://ambientcg.com/a/Snow014",
+    "sources": [
+      {
+        "slug": "Snow014",
+        "author": "Lennart Demes / ambientCG",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://docs.ambientcg.com/license/",
+        "url": "https://ambientcg.com/a/Snow014",
+        "download": "https://ambientcg.com/get?file=Snow014_2K-JPG.zip",
+        "archiveSHA256": "363ceceed3287d14e8d7f7c118a6c9f76370cd3e9930e7ff5cb7bef477ef5330",
+        "method": "Height field photogrammetry",
+        "files": {
+          "Snow014-diffuse.jpg": {
+            "member": "Snow014_2K-JPG_Color.jpg",
+            "sha256": "2885af19a9b62859d8f5659ceca1787b505cf02f9cc66c6ebb9c2d25e9a98491"
+          },
+          "Snow014-nor_gl.jpg": {
+            "member": "Snow014_2K-JPG_NormalGL.jpg",
+            "sha256": "fd12fe765c3b842803fc9f2111a27b58c7236533a54f1a70a670de96f254d720"
+          },
+          "Snow014-rough.jpg": {
+            "member": "Snow014_2K-JPG_Roughness.jpg",
+            "sha256": "cfce4eee9187e57f8ebddd38125d7c12976d57a0a71a48c11c8748088c4d62da"
+          },
+          "Snow014-displacement.jpg": {
+            "member": "Snow014_2K-JPG_Displacement.jpg",
+            "sha256": "1ba460b46c9ff06dc0d72a95188319972b2019e1d6c353964fd5cee737718f97"
+          }
+        }
+      },
+      {
+        "slug": "Ice001",
+        "author": "Lennart Demes / ambientCG",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://docs.ambientcg.com/license/",
+        "url": "https://ambientcg.com/a/Ice001",
+        "download": "https://ambientcg.com/get?file=Ice001_2K-JPG.zip",
+        "archiveSHA256": "8b947252e01f8d454ed078b065f7bc17e43459bc2de89e587ccff96f13a77bfe",
+        "method": "Procedural PBR",
+        "files": {
+          "Ice001-diffuse.jpg": {
+            "member": "Ice001_2K-JPG_Color.jpg",
+            "sha256": "397e2fcf9b79c53a5c131a0d7029e52dd955dafe18084b2fbf933f973b0b6124"
+          },
+          "Ice001-nor_gl.jpg": {
+            "member": "Ice001_2K-JPG_NormalGL.jpg",
+            "sha256": "2014646e3132ab14678539905d9790d3dbb8e31708830155caf8f7a69a8d3b10"
+          },
+          "Ice001-rough.jpg": {
+            "member": "Ice001_2K-JPG_Roughness.jpg",
+            "sha256": "c747048e5f5803086becaf9ebc4e99c39f9c209c450a2b364c38daaecf19822a"
+          },
+          "Ice001-displacement.jpg": {
+            "member": "Ice001_2K-JPG_Displacement.jpg",
+            "sha256": "b282c0845d98e9da724d20425a7a1cea7f93032cab89cea1c557cc97c8f83ce7"
+          }
+        }
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0060",
+    "id": "weather-v4-hz-snow-bridge",
+    "name": "排水浅沟上方的融雪空桥",
+    "author": "代码生成世界 contributors / Lennart Demes / ambientCG / Dario Barresi / Rico Cilliers",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://ambientcg.com/a/Snow014",
+    "sources": [
+      {
+        "slug": "Snow014",
+        "author": "Lennart Demes / ambientCG",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://docs.ambientcg.com/license/",
+        "url": "https://ambientcg.com/a/Snow014",
+        "download": "https://ambientcg.com/get?file=Snow014_2K-JPG.zip",
+        "archiveSHA256": "363ceceed3287d14e8d7f7c118a6c9f76370cd3e9930e7ff5cb7bef477ef5330",
+        "method": "Height field photogrammetry",
+        "files": {
+          "Snow014-diffuse.jpg": {
+            "member": "Snow014_2K-JPG_Color.jpg",
+            "sha256": "2885af19a9b62859d8f5659ceca1787b505cf02f9cc66c6ebb9c2d25e9a98491"
+          },
+          "Snow014-nor_gl.jpg": {
+            "member": "Snow014_2K-JPG_NormalGL.jpg",
+            "sha256": "fd12fe765c3b842803fc9f2111a27b58c7236533a54f1a70a670de96f254d720"
+          },
+          "Snow014-rough.jpg": {
+            "member": "Snow014_2K-JPG_Roughness.jpg",
+            "sha256": "cfce4eee9187e57f8ebddd38125d7c12976d57a0a71a48c11c8748088c4d62da"
+          },
+          "Snow014-displacement.jpg": {
+            "member": "Snow014_2K-JPG_Displacement.jpg",
+            "sha256": "1ba460b46c9ff06dc0d72a95188319972b2019e1d6c353964fd5cee737718f97"
+          }
+        }
+      },
+      {
+        "slug": "rock_face_03",
+        "author": "Dario Barresi / Rico Cilliers",
+        "roles": {
+          "Dario Barresi": "Photography",
+          "Rico Cilliers": "Processing"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/rock_face_03",
+        "files": {
+          "rock_face_03-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_diff_2k.jpg",
+            "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece"
+          },
+          "rock_face_03-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_nor_gl_2k.jpg",
+            "sha256": "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec"
+          },
+          "rock_face_03-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_disp_2k.jpg",
+            "sha256": "5d24ec5a7f4f7333bcf9c158f63d0059d9a3ba234eeff7570a5f6cf2f4522cd5"
+          },
+          "rock_face_03-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_rough_2k.jpg",
+            "sha256": "9ca3e9e196685f702328f24d66f039b72f5330fc35cf2a2c265cfa50a7916301"
+          }
+        }
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0061",
+    "id": "weather-scan-ice-110223",
+    "name": "多伦多淡水滴冻长冰棱",
+    "author": "Antony Szu-Han Chen, John Ladan, Stephen W. Morris / University of Toronto Icicle Atlas",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://www.physics.utoronto.ca/Icicle_Atlas/110223_atlas/index.html",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://www.physics.utoronto.ca/Icicle_Atlas/110223_atlas/index.html"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://www.physics.utoronto.ca/Icicle_Atlas/110223_atlas/110223_stl/110223.409.stl.zip"
+      },
+      {
+        "label": "匹配实验帧",
+        "url": "https://www.physics.utoronto.ca/Icicle_Atlas/110223_atlas/110223_raw/110223.409.jpg"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0062",
+    "id": "weather-scan-ice-110915",
+    "name": "多伦多盐水滴冻波纹冰棱",
+    "author": "Antony Szu-Han Chen, John Ladan, Stephen W. Morris / University of Toronto Icicle Atlas",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://www.physics.utoronto.ca/Icicle_Atlas/110915_atlas/index.html",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://www.physics.utoronto.ca/Icicle_Atlas/110915_atlas/index.html"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://www.physics.utoronto.ca/Icicle_Atlas/110915_atlas/110915_stl/110915.529.stl.zip"
+      },
+      {
+        "label": "匹配实验帧",
+        "url": "https://www.physics.utoronto.ca/Icicle_Atlas/110915_atlas/110915_raw/110915.529.jpg"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0063",
+    "id": "weather-scan-ct-dh-light-iso-3",
+    "name": "深霜样本中的阶状晶体",
+    "author": "Oscar Dick, Neige Calonne, Pascal Hagenmuller, Benoît Laurent",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.1594/PANGAEA.992556",
+    "sources": [
+      {
+        "label": "作者、数据及授权",
+        "url": "https://doi.org/10.1594/PANGAEA.992556"
+      },
+      {
+        "label": "归档下载",
+        "url": "https://download.pangaea.de/dataset/992556/files/DH_light_iso_3_seg.zarr.zip"
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0064",
+    "id": "weather-scan-meltwater-ice-wall",
+    "name": "融雪水形成的垂挂冰幕",
+    "author": "Lassi Kaukonen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/wall-of-ice-17b6a81191f045a1af2d9bb57cad428b",
+    "sources": [
+      {
+        "label": "原始观测与授权",
+        "url": "https://sketchfab.com/3d-models/wall-of-ice-17b6a81191f045a1af2d9bb57cad428b"
+      },
+      {
+        "label": "模型或测量档案",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-001/17b6a81191f045a1af2d9bb57cad428b.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0065",
+    "id": "weather-scan-rainwater-wheel-rut",
+    "name": "林道车辙滞留雨水",
+    "author": "matousekfoto",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/forest-mud-puddle-6a92c9c3db254defa8bc31d240ebe1f2",
+    "sources": [
+      {
+        "label": "原始观测与授权",
+        "url": "https://sketchfab.com/3d-models/forest-mud-puddle-6a92c9c3db254defa8bc31d240ebe1f2"
+      },
+      {
+        "label": "模型或测量档案",
+        "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-080/6a92c9c3db254defa8bc31d240ebe1f2.glb"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0066",
+    "id": "weather-v4-hz-clay-desiccation",
+    "name": "足印周围的退水干裂泥层",
+    "author": "PeterFalkingham",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/human-dog-on-cracked-mud-neston-uk-51b4341ccdd5465084272e0d58420a13",
+    "sources": [
+      {
+        "author": "PeterFalkingham",
+        "url": "https://sketchfab.com/3d-models/human-dog-on-cracked-mud-neston-uk-51b4341ccdd5465084272e0d58420a13",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-143/51b4341ccdd5465084272e0d58420a13.glb",
+        "sha256": "2ada5d799208941f36caca25fba14c0bee75415170c9625b6e5252f37bd62179"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0067",
+    "id": "weather-v4-hz-frozen-puddle",
+    "name": "浅洼封冻气泡列",
+    "author": "代码生成世界 contributors / Rob Tuytel / Dario Barresi / Rico Cilliers",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "sources": [
+      {
+        "slug": "brown_mud",
+        "author": "Rob Tuytel",
+        "roles": {
+          "Rob Tuytel": "All"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/brown_mud",
+        "files": {
+          "brown_mud-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_diff_2k.jpg",
+            "sha256": "726a0f5222fdf8b2bcdbec56fee8ea55150c217eab35a893ad5831f28cee3a5f"
+          },
+          "brown_mud-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_nor_gl_2k.jpg",
+            "sha256": "a3df5f6f7493a1762626c6d0d47872d969744a49931de50fe79f71a5eae8f857"
+          },
+          "brown_mud-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_disp_2k.jpg",
+            "sha256": "cd42cf5e42a77ce272c4d5a1ec32fc67008854664c072f1206a6a4946d0e754d"
+          },
+          "brown_mud-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_rough_2k.jpg",
+            "sha256": "7f37ed5a6d6d6206ea263df37393715883b491a2dff1c8cfa67239922db29ee4"
+          }
+        }
+      },
+      {
+        "slug": "rock_face_03",
+        "author": "Dario Barresi / Rico Cilliers",
+        "roles": {
+          "Dario Barresi": "Photography",
+          "Rico Cilliers": "Processing"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/rock_face_03",
+        "files": {
+          "rock_face_03-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_diff_2k.jpg",
+            "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece"
+          },
+          "rock_face_03-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_nor_gl_2k.jpg",
+            "sha256": "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec"
+          },
+          "rock_face_03-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_disp_2k.jpg",
+            "sha256": "5d24ec5a7f4f7333bcf9c158f63d0059d9a3ba234eeff7570a5f6cf2f4522cd5"
+          },
+          "rock_face_03-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_rough_2k.jpg",
+            "sha256": "9ca3e9e196685f702328f24d66f039b72f5330fc35cf2a2c265cfa50a7916301"
+          }
+        }
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0068",
+    "id": "weather-v4-hz-hail-pad",
+    "name": "覆箔冰雹记录板",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.cocorahs.org/Content.aspx?page=measurehail",
+    "sources": [],
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0069",
+    "id": "weather-v4-hz-root-plate",
+    "name": "倒伏鹅耳枥的翻根土盘",
+    "author": "matousekfoto",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/uprooted-fallen-hornbeam-tree-870b595eda444b4ea23ab9f1db629942",
+    "sources": [
+      {
+        "author": "matousekfoto",
+        "url": "https://sketchfab.com/3d-models/uprooted-fallen-hornbeam-tree-870b595eda444b4ea23ab9f1db629942",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-025/870b595eda444b4ea23ab9f1db629942.glb",
+        "sha256": "fc24cb20874935eecca4b4f9e3374e7c147bd09822cca7e5e3449c60d408adb1"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0070",
+    "id": "weather-v4-hz-rain-sand-imprint",
+    "name": "初雨冲击砂滩的浅坑与湿砂核",
+    "author": "代码生成世界 contributors / Rob Tuytel / Dario Barresi",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/coast_sand_04",
+    "sources": [
+      {
+        "slug": "coast_sand_04",
+        "author": "Rob Tuytel / Dario Barresi",
+        "roles": {
+          "Rob Tuytel": "Photography, Processing",
+          "Dario Barresi": "Processing"
+        },
+        "license": "CC0-1.0",
+        "licenseUrl": "https://polyhaven.com/license",
+        "url": "https://polyhaven.com/a/coast_sand_04",
+        "files": {
+          "coast_sand_04-diffuse.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coast_sand_04/coast_sand_04_diff_2k.jpg",
+            "sha256": "02744081f9aef538b829b00db8ef9d5a11d25c22fc439d5acb4c4353d7dcd4dc"
+          },
+          "coast_sand_04-nor_gl.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coast_sand_04/coast_sand_04_nor_gl_2k.jpg",
+            "sha256": "c2cd2fdd652229e0f4978ac7d6db2935d9845bcccb3dadecb01d6005221e17df"
+          },
+          "coast_sand_04-displacement.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coast_sand_04/coast_sand_04_disp_2k.jpg",
+            "sha256": "1ff0807523f41af8f8a3a894cbd6dfc4a430d5a1684b4767a5f3d69d658fc806"
+          },
+          "coast_sand_04-rough.jpg": {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coast_sand_04/coast_sand_04_rough_2k.jpg",
+            "sha256": "392c34ec2b154a614074fd9eafd25ad7dfa253c2d60c00bb28bcdad272410da2"
+          }
+        }
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0071",
+    "id": "weather-scan-hollow-stump-snow",
+    "name": "朽桩空腔的积雪残缘",
+    "author": "majedhd",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/huge-hollow-stump-with-snow-raw-scan-ca23c20c42624530960dc795fa26cb03",
+    "sources": [
+      {
+        "author": "majedhd",
+        "url": "https://sketchfab.com/3d-models/huge-hollow-stump-with-snow-raw-scan-ca23c20c42624530960dc795fa26cb03",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-119/ca23c20c42624530960dc795fa26cb03.glb",
+        "sha256": "c243c1e0b2964890928f2d94879309092d5814fae48707c1235ee803de47f8cd"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0072",
+    "id": "weather-scan-lightning-fused-soil",
+    "name": "雷击熔土的分枝与附砂壳",
+    "author": "Jeanjy",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://sketchfab.com/3d-models/morongo-valley-fulgurite-41b72031a948463bbdd7b03959ac7ad6",
+    "sources": [
+      {
+        "author": "Jeanjy",
+        "url": "https://sketchfab.com/3d-models/morongo-valley-fulgurite-41b72031a948463bbdd7b03959ac7ad6",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/glbs/000-014/41b72031a948463bbdd7b03959ac7ad6.glb",
+        "sha256": "5a1009d52a6c7d6fb992d35ee56362b2dffab19f2b3c9cec5bb8f98b3ac78a63"
+      }
+    ],
+    "origin": "collected"
+  },
+  {
+    "number": "TQ0073",
+    "id": "weather-v4-hz-station-wet-treads",
+    "name": "站口防滑垫外的带水鞋纹",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29351360/",
+    "sources": [],
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0074",
+    "id": "weather-v4-hz-wiper-water-bank",
+    "name": "雨刷推水脊和扇形扫净区",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://spiral.imperial.ac.uk/entities/publication/86e27bf7-0025-4994-8beb-60c9e0e8afb1",
+    "sources": [],
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0075",
+    "id": "weather-v4-hz-snow-board",
+    "name": "新雪板上的积雪深度界面",
+    "author": "代码生成世界 contributors / Lennart Demes / ambientCG",
+    "license": "MIT + CC0-1.0",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://ambientcg.com/a/Snow014",
+    "sources": [
+      {
+        "slug": "Snow014",
+        "author": "Lennart Demes / ambientCG",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://docs.ambientcg.com/license/",
+        "url": "https://ambientcg.com/a/Snow014",
+        "download": "https://ambientcg.com/get?file=Snow014_2K-JPG.zip",
+        "archiveSHA256": "363ceceed3287d14e8d7f7c118a6c9f76370cd3e9930e7ff5cb7bef477ef5330",
+        "method": "Height field photogrammetry",
+        "files": {
+          "Snow014-diffuse.jpg": {
+            "member": "Snow014_2K-JPG_Color.jpg",
+            "sha256": "2885af19a9b62859d8f5659ceca1787b505cf02f9cc66c6ebb9c2d25e9a98491"
+          },
+          "Snow014-nor_gl.jpg": {
+            "member": "Snow014_2K-JPG_NormalGL.jpg",
+            "sha256": "fd12fe765c3b842803fc9f2111a27b58c7236533a54f1a70a670de96f254d720"
+          },
+          "Snow014-rough.jpg": {
+            "member": "Snow014_2K-JPG_Roughness.jpg",
+            "sha256": "cfce4eee9187e57f8ebddd38125d7c12976d57a0a71a48c11c8748088c4d62da"
+          },
+          "Snow014-displacement.jpg": {
+            "member": "Snow014_2K-JPG_Displacement.jpg",
+            "sha256": "1ba460b46c9ff06dc0d72a95188319972b2019e1d6c353964fd5cee737718f97"
+          }
+        }
+      }
+    ],
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0076",
+    "id": "weather-v4-hz-fog-mooring-eye",
+    "name": "新安江晨雾里的绞缆索眼",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11317607/",
+    "sources": [],
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0077",
+    "id": "weather-v4-hz-jib-telltale",
+    "name": "江风中前帆的弧腹与风向毛线",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.ussailing.org/news/jib-and-mainsail-trim-how-telltales-work/",
+    "sources": [],
+    "origin": "generated"
+  },
+  {
+    "number": "TQ0078",
+    "id": "weather-survey-hz-infa-20210725",
+    "name": "台风烟花 · 杭州湾雨水场",
+    "author": "NOAA/NCEP GFS",
+    "license": "NOAA open data (U.S. Government work)",
+    "licenseUrl": "https://registry.opendata.aws/noaa-gfs-bdp-pds/",
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20210725/18/atmos/gfs.t18z.pgrb2.0p25.f000",
+    "origin": "derived"
+  },
+  {
+    "number": "TQ0079",
+    "id": "weather-survey-hz-winter-20240122",
+    "name": "杭州初雪寒潮 · 高空雪水场",
+    "author": "NOAA/NCEP GFS",
+    "license": "NOAA open data (U.S. Government work)",
+    "licenseUrl": "https://registry.opendata.aws/noaa-gfs-bdp-pds/",
+    "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20240121/18/atmos/gfs.t18z.pgrb2.0p25.f000",
+    "origin": "derived"
+  }
+]
